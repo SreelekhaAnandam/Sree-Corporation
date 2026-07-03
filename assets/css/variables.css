@@ -1,0 +1,98 @@
+/* ==========================================
+   SREE CORPORATION
+   GLOBAL VARIABLES
+========================================== */
+
+:root{
+
+    /* Brand Colors */
+
+    --primary:#0057FF;
+    --secondary:#0A192F;
+    --accent:#00CFFF;
+
+    --dark:#111827;
+    --light:#F8FAFC;
+    --white:#ffffff;
+
+    --success:#16C784;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --gray100:#F9FAFB;
+    --gray200:#F3F4F6;
+    --gray300:#E5E7EB;
+    --gray400:#D1D5DB;
+    --gray500:#9CA3AF;
+    --gray600:#6B7280;
+    --gray700:#374151;
+    --gray800:#1F2937;
+    --gray900:#111827;
+
+    /* Glass */
+
+    --glass-bg:rgba(255,255,255,.08);
+    --glass-border:rgba(255,255,255,.18);
+    --glass-shadow:0 8px 32px rgba(0,0,0,.12);
+
+    /* Gradients */
+
+    --gradient-primary:
+    linear-gradient(
+        135deg,
+        #0057FF,
+        #00CFFF
+    );
+
+    --gradient-dark:
+    linear-gradient(
+        135deg,
+        #0A192F,
+        #111827
+    );
+
+    --gradient-light:
+    linear-gradient(
+        135deg,
+        #F8FAFC,
+        #E5E7EB
+    );
+
+    /* Font */
+
+    --font-main:'Poppins',sans-serif;
+
+    /* Radius */
+
+    --radius-xs:6px;
+    --radius-sm:10px;
+    --radius-md:16px;
+    --radius-lg:22px;
+    --radius-xl:30px;
+    --radius-round:50px;
+
+    /* Shadows */
+
+    --shadow-sm:
+    0 5px 15px rgba(0,0,0,.08);
+
+    --shadow-md:
+    0 10px 30px rgba(0,0,0,.12);
+
+    --shadow-lg:
+    0 25px 50px rgba(0,0,0,.18);
+
+    /* Transition */
+
+    --transition:
+    all .35s ease;
+
+    /* Container */
+
+    --container:1280px;
+
+    /* Navbar */
+
+    --navbar-height:90px;
+
+}

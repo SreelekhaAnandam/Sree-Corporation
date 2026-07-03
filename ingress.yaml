@@ -1,0 +1,33 @@
+apiVersion: networking.k8s.io/v1
+
+kind: Ingress
+
+metadata:
+
+  name: sree-ingress
+
+  namespace: sree-corporation
+
+spec:
+
+  rules:
+
+  - host: sreecorporation.local
+
+    http:
+
+      paths:
+
+      - path: /
+
+        pathType: Prefix
+
+        backend:
+
+          service:
+
+            name: sree-service
+
+            port:
+
+              number: 80

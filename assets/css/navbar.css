@@ -1,0 +1,316 @@
+/* =========================================================
+   SREE CORPORATION
+   PREMIUM NAVBAR
+========================================================= */
+
+@import url("variables.css");
+
+/* ==============================
+   HEADER
+============================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    transition:.4s ease;
+
+}
+
+/* Navbar after scrolling */
+
+header.sticky{
+
+    background:rgba(10,25,47,.96);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.18);
+
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar{
+
+    height:90px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* ==============================
+   LOGO
+============================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.logo img{
+
+    width:48px;
+
+}
+
+.logo h2{
+
+    color:white;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+.logo span{
+
+    color:var(--accent);
+
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    font-weight:500;
+
+    font-size:16px;
+
+    transition:.35s;
+
+}
+
+/* underline animation */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:3px;
+
+    background:var(--accent);
+
+    border-radius:20px;
+
+    transition:.4s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--accent);
+
+}
+
+/* ==============================
+   BUTTON
+============================== */
+
+.nav-btn{
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    background:var(--gradient-primary);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ==============================
+   SEARCH ICON
+============================== */
+
+.search{
+
+    color:white;
+
+    font-size:20px;
+
+    margin-left:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search:hover{
+
+    color:var(--accent);
+
+}
+
+/* ==============================
+   DARK MODE
+============================== */
+
+.theme{
+
+    color:white;
+
+    font-size:20px;
+
+    margin-left:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.theme:hover{
+
+    color:var(--accent);
+
+}
+
+/* ==============================
+   HAMBURGER
+============================== */
+
+.menu-toggle{
+
+    display:none;
+
+    font-size:30px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media(max-width:992px){
+
+.nav-links{
+
+    position:fixed;
+
+    top:90px;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100vh;
+
+    background:#071321;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    transition:.5s;
+
+}
+
+.nav-links.active{
+
+    left:0;
+
+}
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+.nav-btn{
+
+    display:none;
+
+}
+
+}
+
+/* ==============================
+   GLASS NAVBAR
+============================== */
+
+.glass-nav{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(255,255,255,.15);
+
+}

@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+
+kind: Deployment
+
+metadata:
+
+  name: sree-corporation
+
+spec:
+
+  replicas: 2
+
+  selector:
+
+    matchLabels:
+
+      app: sree-corporation
+
+  template:
+
+    metadata:
+
+      labels:
+
+        app: sree-corporation
+
+    spec:
+
+      containers:
+
+      - name: sree-corporation
+
+        image: sree-corporation:latest
+
+        imagePullPolicy: Never
+
+        ports:
+
+        - containerPort: 80
